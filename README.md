@@ -66,6 +66,19 @@ Self-hosted platform that imports bank statements, categorizes transactions with
 ![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
+#### 🏢 [Scrum Ofis](https://github.com/KadirCakay/scrum-ofis) — 2D Scrum & Backend Developer Simulation
+Browser-based 2D office game where you join a start-up as an intern backend developer: write **real JavaScript / Express** code that runs in a sandboxed **Web Worker** against hidden tests, attend Sprint Planning, Daily, Review and Retro, and get promoted sprint by sprint.
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Phaser](https://img.shields.io/badge/Phaser-8B5CF6?style=flat-square)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+
 #### 📚 [LearnEnglish](https://github.com/KadirCakay/LearnEnglish) — Cloud-Native English Learning Platform
 Full-stack app deployed on **Google Kubernetes Engine** with replicas, network policies, persistent storage and an automated **Cloud Build** CI/CD pipeline.
 
